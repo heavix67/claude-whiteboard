@@ -1,0 +1,5 @@
+{
+  "name": "claude-whiteboard",
+  "owner": { "name": "heavix67" },
+  "plugins": [{ "name": "whiteboard", "source": "./" }]
+}

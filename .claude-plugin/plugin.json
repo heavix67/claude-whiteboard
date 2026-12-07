@@ -1,0 +1,6 @@
+{
+  "name": "whiteboard",
+  "version": "0.1.0",
+  "description": "Claude sketches on a whiteboard pane while explaining, and shows/annotates PDF pages beside it",
+  "types": "./types/index.d.ts"
+}
